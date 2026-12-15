@@ -38,7 +38,7 @@ Details for open tasks are in `ROADMAP.md`. History is in `CHANGELOG.md`.
 | P1 | Case study (portfolio), framed with course concepts | Portfolio | High | **Done** | – | Online + `0 Case study/` (Word, PDF); about 5 pages |
 | P2 | Redraw architecture diagram for v3.2 | Portfolio | High | **Done** | – | Design doc + `1 Design doc/Architecture diagram.png` |
 | P3 | Make code run from the folder | Portfolio | High | **Done** | – | Fresh copy: smoke test 7/7, reruns match originals exactly |
-| P4 | Publish on GitHub using the course Git workflow (.gitignore for traces and binaries) | Portfolio | Medium | Open | P1–P3 | Public or private repo link |
+| P4 | Publish on GitHub | Portfolio | Medium | **Done** (push the link fixes; confirm repo is public) | P1–P3 | https://github.com/Seriamyth1/Layered_Cache |
 | G2 | Update TRACKER + CHANGELOG every session; date-named results | Docs | Ongoing | Open | – | – |
 | G3 | Re-export the online doc into `1 Design doc/` after changes | Docs | Ongoing | Open | – | – |
 
@@ -64,6 +64,7 @@ Details for open tasks are in `ROADMAP.md`. History is in `CHANGELOG.md`.
 | R15 | v4: learned pins + cost-aware layered RAM, vs fair baselines | Layered RAM effect ±2–3% (noise); learned pinning (known technique) is what wins; no-go confirmed |
 | R16 | Fairness fix: delayed pins replace time-zero pins | Earlier "first 20%" baseline used knowledge of that 20% in advance |
 | R17 | Simulator core ported to C, Rust, Go, Java, JavaScript | All 6 identical on both real traces; C/Rust 17–20× faster than Python |
+| R23 | Published on GitHub; private Claude links replaced with repo paths | Repo self-contained |
 | R22 | Diagram redrawn (P2); code portable with setup, smoke test and RUNNING.md (P3) | Verified from a fresh copy |
 | R21 | Case study written | Online doc + Word/PDF; one table error caught and fixed |
 | R20 | Headroom test (hindsight bounds) + options register | 15–60% headroom, mostly from placement prediction, not layering; OPTIONS.md lists every idea and verdict |

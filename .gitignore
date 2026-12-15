@@ -1,0 +1,18 @@
+# Downloaded by setup_data.sh (about 70 MB, and a git repo of its own)
+data/
+
+# Results written by reruns (originals in "3 Results/" are tracked)
+3 Results/reruns/
+
+# Built language ports and their binary traces
+4 Language ports/*.bin
+4 Language ports/c/core
+4 Language ports/rust/target/
+4 Language ports/rust/Cargo.lock
+4 Language ports/go/core
+4 Language ports/java/*.class
+
+# Python and OS clutter
+__pycache__/
+*.pyc
+.DS_Store

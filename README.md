@@ -1,12 +1,12 @@
 # Inode-class layered caching project
 
-Live version of the design doc: https://claude.ai/artifact/1d3uMdQFFgwrhanxaPhtth
+Full design doc: [`1 Design doc/`](1%20Design%20doc/) (Word and Markdown, plus the architecture diagram).
 
 ## Running the code
 `./setup_data.sh` once, then `./smoke_test.sh` to check everything works (5–10 minutes). `RUNNING.md` has the command for every experiment. Paths are relative to this folder, so it runs from wherever the folder is.
 
 ## 0 Case study (start here)
-A short write-up of the whole project: `0 Case study/Case study.pdf` (also Word, and [online](https://claude.ai/artifact/GpzdKewsh1PLid3N9MKbAT)).
+A short write-up of the whole project: `0 Case study/Case study.pdf` (also as Word).
 
 ## Tracking
 - `ROADMAP.md`: what's still open, broken into steps, with a recommended order and a "done when" for each.

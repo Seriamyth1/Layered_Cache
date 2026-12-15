@@ -4,6 +4,13 @@ Newest first. Each entry records what changed, what was found, and any decisions
 
 ## 2026-12-14
 
+### Published on GitHub (P4)
+- Pushed with GitHub Desktop to https://github.com/Seriamyth1/Layered_Cache (repo folder `LayeredCach/`).
+- **Made the repo self-contained:** the README and changelog no longer link to private Claude docs, and the case study's design-doc link points to this repository. The case study PDF and Word files were re-exported.
+- The `.gitignore` (created one folder above the repo) was moved into the repo.
+- **To do in GitHub Desktop:** commit and push these changes. Optionally stop tracking `.DS_Store`.
+- **Visibility unconfirmed:** the repo page wasn't publicly reachable when checked right after the push. If it's private, change it on GitHub under Settings → General → Danger Zone → Change visibility.
+
 ### Diagram redrawn and code made portable (P2, P3)
 - **P2:** the architecture diagram in the design doc was redrawn for v3.2: heat tracker, cache class (memory only), tier mover (cost-benefit, HDD shadow), the four layers with v3.2's rules, and the small-file fallback. Caption and lead sentence updated; `1 Design doc/Architecture diagram.png` replaced; doc re-exported.
 - **P3:** all 13 hard-coded paths removed. New `2 Simulator code/paths.py` finds data and results relative to the project folder (overridable with `LIBCACHESIM_DATA` and `RESULTS_DIR`). Added:
@@ -19,7 +26,7 @@ Newest first. Each entry records what changed, what was found, and any decisions
 - **Problem caught by the test:** the language-workload rerun first overwrote the shipped results file. It now writes to `3 Results/reruns/`.
 
 ### Case study written (P1)
-- Case study: [online](https://claude.ai/artifact/GpzdKewsh1PLid3N9MKbAT), plus Word and PDF copies in `0 Case study/`. Sections: summary, the idea, how it was tested, results, mistakes caught, where the headroom is, lessons tied to course concepts, files and sources. It runs about 5 pages because of the tables.
+- Case study: Word and PDF in `0 Case study/` (written as a Claude doc, exported). Sections: summary, the idea, how it was tested, results, mistakes caught, where the headroom is, lessons tied to course concepts, files and sources. It runs about 5 pages because of the tables.
 - **Correction while writing:** two S3-FIFO cells in the results table first held v3.2's numbers. Fixed to the real values (1,747 µs and 1,473 µs, 5-seed means), which also showed v3.2 beat S3-FIFO on synthetic data.
 - **Twitter headroom run finished (H1):** best practical 1,112 µs (v4) vs hindsight reference 951 µs, so about 15% room. Added to OPTIONS.md and `3 Results/out_headroom.json`.
 - The case study is written as a portfolio piece. If used for coursework, it must be rewritten in the student's own words (course policy).
