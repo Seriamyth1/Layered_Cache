@@ -1,0 +1,176 @@
+[
+ [
+  "('tw', 0, 1000000, (0.005, 0.02, 0.05))",
+  "Design v3.2",
+  "{}",
+  {
+   "mean_us": 2485.3,
+   "p50_us": 0.5,
+   "p99_us": 20666.2,
+   "p999_us": 35118.5,
+   "by_kind": {
+    "get": 2485.3
+   },
+   "hdd_util": 0.622,
+   "hdd_busy_s": 1565.0,
+   "ssd_busy_s": 36.7,
+   "ssd_written_GB": 0.056,
+   "migrated_GB": 0.0,
+   "moves_done": 0,
+   "moves_aborted": 0,
+   "metadata_writes": 0,
+   "class_changes_in_memory": 0,
+   "avg_dirty_in_RAM_MB": 0.0,
+   "avg_single_copy_on_SSD_MB": 0.0,
+   "policy_metadata_pct_of_RAM": 0.0,
+   "cache_metadata_pct_of_RAM": 164.45,
+   "lost_on_reboot_MB": 0.0,
+   "secs": 4
+  }
+ ],
+ [
+  "('tw', 0, 1000000)",
+  "Design v3.2",
+  "{}",
+  {
+   "mean_us": 2225.9,
+   "p50_us": 0.5,
+   "p99_us": 20569.2,
+   "p999_us": 60094.9,
+   "by_kind": {
+    "get": 2225.9
+   },
+   "hdd_util": 0.602,
+   "hdd_busy_s": 1332.3,
+   "ssd_busy_s": 31.9,
+   "ssd_written_GB": 0.047,
+   "migrated_GB": 0.0,
+   "moves_done": 0,
+   "moves_aborted": 0,
+   "metadata_writes": 0,
+   "class_changes_in_memory": 0,
+   "avg_dirty_in_RAM_MB": 0.0,
+   "avg_single_copy_on_SSD_MB": 0.0,
+   "policy_metadata_pct_of_RAM": 0.0,
+   "cache_metadata_pct_of_RAM": 167.35,
+   "lost_on_reboot_MB": 0.0,
+   "secs": 4
+  }
+ ],
+ [
+  "('tw', 0, 1000000, (0.02, 0.08, 0.2))",
+  "Design v3.2",
+  "{}",
+  {
+   "mean_us": 1746.4,
+   "p50_us": 0.5,
+   "p99_us": 16793.7,
+   "p999_us": 54793.5,
+   "by_kind": {
+    "get": 1746.4
+   },
+   "hdd_util": 0.517,
+   "hdd_busy_s": 1144.8,
+   "ssd_busy_s": 27.6,
+   "ssd_written_GB": 0.04,
+   "migrated_GB": 0.0,
+   "moves_done": 0,
+   "moves_aborted": 0,
+   "metadata_writes": 0,
+   "class_changes_in_memory": 0,
+   "avg_dirty_in_RAM_MB": 0.0,
+   "avg_single_copy_on_SSD_MB": 0.0,
+   "policy_metadata_pct_of_RAM": 0.0,
+   "cache_metadata_pct_of_RAM": 173.39,
+   "lost_on_reboot_MB": 0.0,
+   "secs": 3
+  }
+ ],
+ [
+  "('tw', 3000000, 1000000)",
+  "Design v3.2",
+  "{}",
+  {
+   "mean_us": 1988.8,
+   "p50_us": 0.5,
+   "p99_us": 17182.0,
+   "p999_us": 28721.4,
+   "by_kind": {
+    "get": 1988.8
+   },
+   "hdd_util": 0.556,
+   "hdd_busy_s": 1365.8,
+   "ssd_busy_s": 33.1,
+   "ssd_written_GB": 0.048,
+   "migrated_GB": 0.0,
+   "moves_done": 0,
+   "moves_aborted": 0,
+   "metadata_writes": 0,
+   "class_changes_in_memory": 0,
+   "avg_dirty_in_RAM_MB": 0.0,
+   "avg_single_copy_on_SSD_MB": 0.0,
+   "policy_metadata_pct_of_RAM": 0.0,
+   "cache_metadata_pct_of_RAM": 171.27,
+   "lost_on_reboot_MB": 0.0,
+   "secs": 4
+  }
+ ],
+ [
+  "('tw', 6000000, 1000000)",
+  "Design v3.2",
+  "{}",
+  {
+   "mean_us": 2296.3,
+   "p50_us": 0.5,
+   "p99_us": 17310.7,
+   "p999_us": 176195.1,
+   "by_kind": {
+    "get": 2296.3
+   },
+   "hdd_util": 0.546,
+   "hdd_busy_s": 1410.5,
+   "ssd_busy_s": 34.2,
+   "ssd_written_GB": 0.049,
+   "migrated_GB": 0.0,
+   "moves_done": 0,
+   "moves_aborted": 0,
+   "metadata_writes": 0,
+   "class_changes_in_memory": 0,
+   "avg_dirty_in_RAM_MB": 0.0,
+   "avg_single_copy_on_SSD_MB": 0.0,
+   "policy_metadata_pct_of_RAM": 0.0,
+   "cache_metadata_pct_of_RAM": 174.15,
+   "lost_on_reboot_MB": 0.0,
+   "secs": 4
+  }
+ ],
+ [
+  "('tw', 9000000, 1000000)",
+  "Design v3.2",
+  "{}",
+  {
+   "mean_us": 2265.7,
+   "p50_us": 0.5,
+   "p99_us": 18927.9,
+   "p999_us": 65100.3,
+   "by_kind": {
+    "get": 2265.7
+   },
+   "hdd_util": 0.584,
+   "hdd_busy_s": 1348.6,
+   "ssd_busy_s": 32.5,
+   "ssd_written_GB": 0.046,
+   "migrated_GB": 0.0,
+   "moves_done": 0,
+   "moves_aborted": 0,
+   "metadata_writes": 0,
+   "class_changes_in_memory": 0,
+   "avg_dirty_in_RAM_MB": 0.0,
+   "avg_single_copy_on_SSD_MB": 0.0,
+   "policy_metadata_pct_of_RAM": 0.0,
+   "cache_metadata_pct_of_RAM": 174.54,
+   "lost_on_reboot_MB": 0.0,
+   "secs": 4
+  }
+ ]
+]

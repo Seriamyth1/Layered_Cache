@@ -1,0 +1,134 @@
+{
+ "cp.bin": {
+  "Python": {
+   "median_s": 3.051,
+   "peak_MB": 30.4,
+   "runs": 3,
+   "output": "1141869 32408 8272 28307 416713 25041147485 574616 2353627136 534 125042688",
+   "consistent": true,
+   "rc": 0,
+   "err": "",
+   "matches_python": true
+  },
+  "C": {
+   "median_s": 0.179,
+   "peak_MB": 26.3,
+   "runs": 3,
+   "output": "1141869 32408 8272 28307 416713 25041147485 574616 2353627136 534 125042688",
+   "consistent": true,
+   "rc": 0,
+   "err": "",
+   "matches_python": true
+  },
+  "Rust": {
+   "median_s": 0.252,
+   "peak_MB": 15.1,
+   "runs": 3,
+   "output": "1141869 32408 8272 28307 416713 25041147485 574616 2353627136 534 125042688",
+   "consistent": true,
+   "rc": 0,
+   "err": "",
+   "matches_python": true
+  },
+  "Go": {
+   "median_s": 0.394,
+   "peak_MB": 29.3,
+   "runs": 3,
+   "output": "1141869 32408 8272 28307 416713 25041147485 574616 2353627136 534 125042688",
+   "consistent": true,
+   "rc": 0,
+   "err": "",
+   "matches_python": true
+  },
+  "Java": {
+   "median_s": 0.772,
+   "peak_MB": 299.7,
+   "runs": 3,
+   "output": "1141869 32408 8272 28307 416713 25041147485 574616 2353627136 534 125042688",
+   "consistent": true,
+   "rc": 0,
+   "err": "",
+   "matches_python": true
+  },
+  "JavaScript (Node)": {
+   "median_s": 1.039,
+   "peak_MB": 138.0,
+   "runs": 3,
+   "output": "1141869 32408 8272 28307 416713 25041147485 574616 2353627136 534 125042688",
+   "consistent": true,
+   "rc": 0,
+   "err": "",
+   "matches_python": true
+  }
+ },
+ "tw.bin": {
+  "Python": {
+   "median_s": 46.681,
+   "peak_MB": 246.0,
+   "runs": 1,
+   "output": "10000000 7825786 535790 466879 1171545 71227339930 0 0 186420 28063048",
+   "consistent": true,
+   "rc": 0,
+   "err": "",
+   "matches_python": true
+  },
+  "C": {
+   "median_s": 2.305,
+   "peak_MB": 167.1,
+   "runs": 3,
+   "output": "10000000 7825786 535790 466879 1171545 71227339930 0 0 186420 28063048",
+   "consistent": true,
+   "rc": 0,
+   "err": "",
+   "matches_python": true
+  },
+  "Rust": {
+   "median_s": 2.745,
+   "peak_MB": 145.1,
+   "runs": 3,
+   "output": "10000000 7825786 535790 466879 1171545 71227339930 0 0 186420 28063048",
+   "consistent": true,
+   "rc": 0,
+   "err": "",
+   "matches_python": true
+  },
+  "Go": {
+   "median_s": 7.47,
+   "peak_MB": 310.3,
+   "runs": 3,
+   "output": "10000000 7825786 535790 466879 1171545 71227339930 0 0 186420 28063048",
+   "consistent": true,
+   "rc": 0,
+   "err": "",
+   "matches_python": true
+  },
+  "Java": {
+   "median_s": 6.249,
+   "peak_MB": 2860.8,
+   "runs": 3,
+   "output": "10000000 7825786 535790 466879 1171545 71227339930 0 0 186420 28063048",
+   "consistent": true,
+   "rc": 0,
+   "err": "",
+   "matches_python": true
+  },
+  "JavaScript (Node)": {
+   "median_s": 7.741,
+   "peak_MB": 341.9,
+   "runs": 3,
+   "output": "10000000 7825786 535790 466879 1171545 71227339930 0 0 186420 28063048",
+   "consistent": true,
+   "rc": 0,
+   "err": "",
+   "matches_python": true
+  }
+ },
+ "lines_of_code": {
+  "Python": 132,
+  "C": 163,
+  "Rust": 131,
+  "Go": 294,
+  "Java": 125,
+  "JavaScript (Node)": 119
+ }
+}

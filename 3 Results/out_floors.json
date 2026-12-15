@@ -1,0 +1,188 @@
+{
+ "1": {
+  "floors sum 55%": {
+   "hot@B": {
+    "n": 104989,
+    "mean_us": 4.5,
+    "p99_us": 100.0
+   },
+   "normal@B": {
+    "n": 45149,
+    "mean_us": 3304.1,
+    "p99_us": 6000.5
+   },
+   "stream@B": {
+    "n": 149862,
+    "mean_us": 6000.0,
+    "p99_us": 6000.0
+   },
+   "layer_share": {
+    "hdd": 0.531,
+    "ram": 0.416,
+    "ssd": 0.004,
+    "ssdc": 0.049
+   },
+   "migrated_blocks": 0,
+   "inode_writes": 0,
+   "reclass_events": 0,
+   "ram_evictions": 190009,
+   "ram_borrow_evictions": 72623,
+   "ssdc_evictions": 19894,
+   "ssdc_borrow_evictions": 0
+  },
+  "floors sum 150%": {
+   "hot@B": {
+    "n": 104989,
+    "mean_us": 5.2,
+    "p99_us": 100.0
+   },
+   "normal@B": {
+    "n": 45149,
+    "mean_us": 3311.1,
+    "p99_us": 6080.0
+   },
+   "stream@B": {
+    "n": 149862,
+    "mean_us": 6000.0,
+    "p99_us": 6000.0
+   },
+   "layer_share": {
+    "hdd": 0.531,
+    "ram": 0.416,
+    "ssd": 0.004,
+    "ssdc": 0.049
+   },
+   "migrated_blocks": 0,
+   "inode_writes": 0,
+   "reclass_events": 0,
+   "ram_evictions": 190031,
+   "ram_borrow_evictions": 61779,
+   "ssdc_evictions": 19959,
+   "ssdc_borrow_evictions": 0
+  }
+ },
+ "2": {
+  "floors sum 55%": {
+   "hot@B": {
+    "n": 105413,
+    "mean_us": 4.7,
+    "p99_us": 100.0
+   },
+   "normal@B": {
+    "n": 44651,
+    "mean_us": 3305.0,
+    "p99_us": 6000.5
+   },
+   "stream@B": {
+    "n": 149936,
+    "mean_us": 6000.0,
+    "p99_us": 6000.0
+   },
+   "layer_share": {
+    "hdd": 0.53,
+    "ram": 0.417,
+    "ssd": 0.004,
+    "ssdc": 0.049
+   },
+   "migrated_blocks": 0,
+   "inode_writes": 0,
+   "reclass_events": 0,
+   "ram_evictions": 189984,
+   "ram_borrow_evictions": 72015,
+   "ssdc_evictions": 19627,
+   "ssdc_borrow_evictions": 0
+  },
+  "floors sum 150%": {
+   "hot@B": {
+    "n": 105413,
+    "mean_us": 5.4,
+    "p99_us": 100.0
+   },
+   "normal@B": {
+    "n": 44651,
+    "mean_us": 3311.6,
+    "p99_us": 6080.0
+   },
+   "stream@B": {
+    "n": 149936,
+    "mean_us": 6000.0,
+    "p99_us": 6000.0
+   },
+   "layer_share": {
+    "hdd": 0.53,
+    "ram": 0.417,
+    "ssd": 0.004,
+    "ssdc": 0.049
+   },
+   "migrated_blocks": 0,
+   "inode_writes": 0,
+   "reclass_events": 0,
+   "ram_evictions": 189992,
+   "ram_borrow_evictions": 61727,
+   "ssdc_evictions": 19689,
+   "ssdc_borrow_evictions": 0
+  }
+ },
+ "3": {
+  "floors sum 55%": {
+   "hot@B": {
+    "n": 104935,
+    "mean_us": 4.6,
+    "p99_us": 100.0
+   },
+   "normal@B": {
+    "n": 45153,
+    "mean_us": 3293.5,
+    "p99_us": 6000.5
+   },
+   "stream@B": {
+    "n": 149912,
+    "mean_us": 6000.0,
+    "p99_us": 6000.0
+   },
+   "layer_share": {
+    "hdd": 0.53,
+    "ram": 0.416,
+    "ssd": 0.004,
+    "ssdc": 0.05
+   },
+   "migrated_blocks": 0,
+   "inode_writes": 0,
+   "reclass_events": 0,
+   "ram_evictions": 190253,
+   "ram_borrow_evictions": 72890,
+   "ssdc_evictions": 19813,
+   "ssdc_borrow_evictions": 0
+  },
+  "floors sum 150%": {
+   "hot@B": {
+    "n": 104935,
+    "mean_us": 5.2,
+    "p99_us": 100.0
+   },
+   "normal@B": {
+    "n": 45153,
+    "mean_us": 3297.7,
+    "p99_us": 6080.0
+   },
+   "stream@B": {
+    "n": 149912,
+    "mean_us": 6000.0,
+    "p99_us": 6000.0
+   },
+   "layer_share": {
+    "hdd": 0.531,
+    "ram": 0.415,
+    "ssd": 0.004,
+    "ssdc": 0.05
+   },
+   "migrated_blocks": 0,
+   "inode_writes": 0,
+   "reclass_events": 0,
+   "ram_evictions": 190380,
+   "ram_borrow_evictions": 61859,
+   "ssdc_evictions": 19855,
+   "ssdc_borrow_evictions": 0
+  }
+ }
+}

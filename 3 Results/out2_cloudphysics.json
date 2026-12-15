@@ -1,0 +1,66 @@
+{
+ "accesses": 1141869,
+ "files": 6310,
+ "footprint_blocks": 269210,
+ "ram": 2692,
+ "ssdc": 10768,
+ "ssd_tier": 26921,
+ "results": {
+  "Shared LRU, no tiering": {
+   "mean_us": 5333.1,
+   "p99_us": 6000.0,
+   "p999_us": 6000.0,
+   "by_kind": {
+    "read": 5460.2,
+    "write": 5239.0
+   },
+   "fg_device_s": 6089.7,
+   "migration_device_s": 0.0,
+   "total_device_s": 6089.7,
+   "migrated_blocks": 0,
+   "class_changes": 0
+  },
+  "Heat tiering only (Ziggurat-style)": {
+   "mean_us": 5008.5,
+   "p99_us": 6000.0,
+   "p999_us": 6000.0,
+   "by_kind": {
+    "read": 5003.2,
+    "write": 5012.4
+   },
+   "fg_device_s": 5719.0,
+   "migration_device_s": 16812.2,
+   "total_device_s": 22531.2,
+   "migrated_blocks": 2756096,
+   "class_changes": 43064
+  },
+  "Design v1 (static shares, top-k)": {
+   "mean_us": 4994.7,
+   "p99_us": 6000.0,
+   "p999_us": 6000.0,
+   "by_kind": {
+    "read": 4977.7,
+    "write": 5007.2
+   },
+   "fg_device_s": 5703.3,
+   "migration_device_s": 16812.2,
+   "total_device_s": 22515.4,
+   "migrated_blocks": 2756096,
+   "class_changes": 43064
+  },
+  "Design v2 (adaptive, cost-benefit, decoupled)": {
+   "mean_us": 4751.3,
+   "p99_us": 6000.0,
+   "p999_us": 6000.0,
+   "by_kind": {
+    "read": 4726.7,
+    "write": 4769.4
+   },
+   "fg_device_s": 5425.3,
+   "migration_device_s": 624.6,
+   "total_device_s": 6049.9,
+   "migrated_blocks": 102400,
+   "class_changes": 29356
+  }
+ }
+}

@@ -1,0 +1,230 @@
+{
+ "1": {
+  "learned, hysteresis=off": {
+   "flat@A": {
+    "n": 300000,
+    "mean_us": 2925.7,
+    "p99_us": 6000.5
+   },
+   "layer_share": {
+    "hdd": 0.453,
+    "ram": 0.157,
+    "ssd": 0.042,
+    "ssdc": 0.347
+   },
+   "migrated_blocks": 59680,
+   "inode_writes": 3730,
+   "reclass_events": 3730,
+   "ram_evictions": 266707,
+   "ram_borrow_evictions": 104933,
+   "ssdc_evictions": 149995,
+   "ssdc_borrow_evictions": 13611,
+   "migrated_per_epoch": [
+    3680,
+    4256,
+    4224,
+    4064,
+    4096,
+    3616,
+    3776,
+    4128,
+    4160,
+    3936,
+    4128,
+    3936,
+    3616,
+    3616,
+    4448
+   ]
+  },
+  "learned, hysteresis=on": {
+   "flat@A": {
+    "n": 300000,
+    "mean_us": 2562.0,
+    "p99_us": 6000.5
+   },
+   "layer_share": {
+    "hdd": 0.395,
+    "ram": 0.157,
+    "ssd": 0.1,
+    "ssdc": 0.348
+   },
+   "migrated_blocks": 49504,
+   "inode_writes": 3094,
+   "reclass_events": 3094,
+   "ram_evictions": 266726,
+   "ram_borrow_evictions": 151013,
+   "ssdc_evictions": 149881,
+   "ssdc_borrow_evictions": 59835,
+   "migrated_per_epoch": [
+    3680,
+    3168,
+    3168,
+    3312,
+    3232,
+    3024,
+    3280,
+    3488,
+    3360,
+    3344,
+    3472,
+    3152,
+    3072,
+    3024,
+    3728
+   ]
+  }
+ },
+ "2": {
+  "learned, hysteresis=off": {
+   "flat@A": {
+    "n": 300000,
+    "mean_us": 2927.9,
+    "p99_us": 6000.5
+   },
+   "layer_share": {
+    "hdd": 0.454,
+    "ram": 0.157,
+    "ssd": 0.042,
+    "ssdc": 0.347
+   },
+   "migrated_blocks": 59072,
+   "inode_writes": 3692,
+   "reclass_events": 3692,
+   "ram_evictions": 266584,
+   "ram_borrow_evictions": 105078,
+   "ssdc_evictions": 150027,
+   "ssdc_borrow_evictions": 13752,
+   "migrated_per_epoch": [
+    3680,
+    4160,
+    4192,
+    3872,
+    4032,
+    3776,
+    3840,
+    4032,
+    4000,
+    3904,
+    3616,
+    4000,
+    4000,
+    3904,
+    4064
+   ]
+  },
+  "learned, hysteresis=on": {
+   "flat@A": {
+    "n": 300000,
+    "mean_us": 2542.1,
+    "p99_us": 6000.5
+   },
+   "layer_share": {
+    "hdd": 0.393,
+    "ram": 0.157,
+    "ssd": 0.103,
+    "ssdc": 0.347
+   },
+   "migrated_blocks": 48528,
+   "inode_writes": 3033,
+   "reclass_events": 3033,
+   "ram_evictions": 266624,
+   "ram_borrow_evictions": 153613,
+   "ssdc_evictions": 150046,
+   "ssdc_borrow_evictions": 62697,
+   "migrated_per_epoch": [
+    3680,
+    3088,
+    3264,
+    3152,
+    3504,
+    3152,
+    3056,
+    3024,
+    3504,
+    3056,
+    2992,
+    3264,
+    3392,
+    3264,
+    3136
+   ]
+  }
+ },
+ "3": {
+  "learned, hysteresis=off": {
+   "flat@A": {
+    "n": 300000,
+    "mean_us": 2925.1,
+    "p99_us": 6000.5
+   },
+   "layer_share": {
+    "hdd": 0.454,
+    "ram": 0.157,
+    "ssd": 0.042,
+    "ssdc": 0.347
+   },
+   "migrated_blocks": 59296,
+   "inode_writes": 3706,
+   "reclass_events": 3706,
+   "ram_evictions": 266400,
+   "ram_borrow_evictions": 104837,
+   "ssdc_evictions": 149831,
+   "ssdc_borrow_evictions": 13411,
+   "migrated_per_epoch": [
+    3680,
+    3968,
+    3968,
+    4352,
+    3968,
+    3648,
+    3648,
+    4128,
+    3680,
+    4032,
+    4064,
+    3808,
+    4224,
+    3904,
+    4224
+   ]
+  },
+  "learned, hysteresis=on": {
+   "flat@A": {
+    "n": 300000,
+    "mean_us": 2547.5,
+    "p99_us": 6000.5
+   },
+   "layer_share": {
+    "hdd": 0.394,
+    "ram": 0.157,
+    "ssd": 0.102,
+    "ssdc": 0.347
+   },
+   "migrated_blocks": 47424,
+   "inode_writes": 2964,
+   "reclass_events": 2964,
+   "ram_evictions": 266380,
+   "ram_borrow_evictions": 153050,
+   "ssdc_evictions": 149924,
+   "ssdc_borrow_evictions": 61696,
+   "migrated_per_epoch": [
+    3680,
+    3120,
+    2848,
+    3136,
+    3328,
+    2944,
+    2944,
+    3040,
+    2992,
+    3232,
+    3152,
+    3184,
+    3344,
+    3008,
+    3472
+   ]
+  }
+ }
+}

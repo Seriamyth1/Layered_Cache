@@ -1,0 +1,8 @@
+two writers during a move        naive protocol    1487 states  FAIL: acknowledged write lost (reads v2); crash: acknowledged write lost (reads v2)
+two writers during a move        fixed protocol     651 states  OK
+reader during a move             naive protocol    1635 states  FAIL: acknowledged write lost (reads v2); crash: acknowledged write lost (reads v2); crash: reader saw garbage; crash: reader saw stale data; reader saw garbage; reader saw stale data
+reader during a move             fixed protocol    1531 states  OK
+delete during a move             naive protocol      17 states  FAIL: crash: double free; double free; leaked copy after delete
+delete during a move             fixed protocol      36 states  OK
+dirty RAM flush during a move    naive protocol      62 states  FAIL: acknowledged write lost (reads v2); crash: acknowledged write lost (reads v2)
+dirty RAM flush during a move    fixed protocol      73 states  OK

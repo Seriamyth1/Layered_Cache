@@ -1,0 +1,203 @@
+[
+ [
+  "('syn', 'isolation', 1)",
+  "Linux 2-list + bcache cutoff",
+  "{}",
+  {
+   "mean_us": 2133.6,
+   "p50_us": 0.5,
+   "p99_us": 12880.0,
+   "p999_us": 426824.8,
+   "by_kind": {
+    "hot@A": 1856.5,
+    "hot@B": 340.4,
+    "hot@C": 225.2,
+    "normal@A": 6714.5,
+    "normal@B": 3740.8,
+    "normal@C": 3413.8,
+    "stream@B": 2442.6
+   },
+   "hdd_util": 0.424,
+   "hdd_busy_s": 544.2,
+   "ssd_busy_s": 13.9,
+   "ssd_written_GB": 0.351,
+   "migrated_GB": 0.0,
+   "moves_done": 0,
+   "moves_aborted": 0,
+   "metadata_writes": 0,
+   "class_changes_in_memory": 0,
+   "avg_dirty_in_RAM_MB": 0.4,
+   "avg_single_copy_on_SSD_MB": 3.45,
+   "policy_metadata_pct_of_RAM": 0.0,
+   "cache_metadata_pct_of_RAM": 4.88,
+   "lost_on_reboot_MB": 0.22,
+   "after_reboot_mean_us": 2543.5,
+   "secs": 1
+  }
+ ],
+ [
+  "('syn', 'isolation', 1)",
+  "Design v2",
+  "{}",
+  {
+   "mean_us": 1494.1,
+   "p50_us": 0.5,
+   "p99_us": 9440.0,
+   "p999_us": 426824.8,
+   "by_kind": {
+    "hot@A": 1679.7,
+    "hot@B": 19.5,
+    "hot@C": 16.9,
+    "normal@A": 6018.8,
+    "normal@B": 2106.3,
+    "normal@C": 1891.4,
+    "stream@B": 1191.1
+   },
+   "hdd_util": 0.267,
+   "hdd_busy_s": 343.0,
+   "ssd_busy_s": 17.4,
+   "ssd_written_GB": 0.417,
+   "migrated_GB": 0.032,
+   "moves_done": 705,
+   "moves_aborted": 2,
+   "metadata_writes": 705,
+   "class_changes_in_memory": 1552,
+   "avg_dirty_in_RAM_MB": 0.42,
+   "avg_single_copy_on_SSD_MB": 24.2,
+   "policy_metadata_pct_of_RAM": 1.47,
+   "cache_metadata_pct_of_RAM": 19.28,
+   "lost_on_reboot_MB": 0.42,
+   "after_reboot_mean_us": 931.3,
+   "secs": 2
+  }
+ ],
+ [
+  "('syn', 'isolation', 1)",
+  "Design v3",
+  "{}",
+  {
+   "mean_us": 1642.2,
+   "p50_us": 0.5,
+   "p99_us": 11352.1,
+   "p999_us": 426824.8,
+   "by_kind": {
+    "hot@A": 1801.5,
+    "hot@B": 31.4,
+    "hot@C": 18.7,
+    "normal@A": 6738.7,
+    "normal@B": 2188.5,
+    "normal@C": 2047.5,
+    "stream@B": 1346.5
+   },
+   "hdd_util": 0.328,
+   "hdd_busy_s": 421.1,
+   "ssd_busy_s": 9.1,
+   "ssd_written_GB": 0.127,
+   "migrated_GB": 0.124,
+   "moves_done": 2141,
+   "moves_aborted": 15,
+   "metadata_writes": 2141,
+   "class_changes_in_memory": 1523,
+   "avg_dirty_in_RAM_MB": 0.43,
+   "avg_single_copy_on_SSD_MB": 0.36,
+   "policy_metadata_pct_of_RAM": 1.46,
+   "cache_metadata_pct_of_RAM": 5.99,
+   "lost_on_reboot_MB": 0.42,
+   "after_reboot_mean_us": 844.1,
+   "secs": 2
+  }
+ ],
+ [
+  "('cp', 256)",
+  "Linux 2-list + bcache cutoff",
+  "{}",
+  {
+   "mean_us": 1162.8,
+   "p50_us": 0.5,
+   "p99_us": 8810.5,
+   "p999_us": 11712.5,
+   "by_kind": {
+    "read": 2733.1,
+    "write": 0.5
+   },
+   "hdd_util": 0.026,
+   "hdd_busy_s": 3650.3,
+   "ssd_busy_s": 103.7,
+   "ssd_written_GB": 4.212,
+   "migrated_GB": 0.0,
+   "moves_done": 0,
+   "moves_aborted": 0,
+   "metadata_writes": 0,
+   "class_changes_in_memory": 0,
+   "avg_dirty_in_RAM_MB": 0.16,
+   "avg_single_copy_on_SSD_MB": 18.98,
+   "policy_metadata_pct_of_RAM": 0.0,
+   "cache_metadata_pct_of_RAM": 4.88,
+   "lost_on_reboot_MB": 0.78,
+   "after_reboot_mean_us": 926.8,
+   "secs": 6
+  }
+ ],
+ [
+  "('cp', 256)",
+  "Design v2",
+  "{}",
+  {
+   "mean_us": 1127.5,
+   "p50_us": 0.5,
+   "p99_us": 8763.8,
+   "p999_us": 11728.5,
+   "by_kind": {
+    "read": 2650.1,
+    "write": 0.5
+   },
+   "hdd_util": 0.026,
+   "hdd_busy_s": 3626.9,
+   "ssd_busy_s": 104.4,
+   "ssd_written_GB": 4.261,
+   "migrated_GB": 0.035,
+   "moves_done": 134,
+   "moves_aborted": 0,
+   "metadata_writes": 134,
+   "class_changes_in_memory": 2943,
+   "avg_dirty_in_RAM_MB": 0.17,
+   "avg_single_copy_on_SSD_MB": 34.99,
+   "policy_metadata_pct_of_RAM": 1.12,
+   "cache_metadata_pct_of_RAM": 27.32,
+   "lost_on_reboot_MB": 0.78,
+   "after_reboot_mean_us": 996.6,
+   "secs": 9
+  }
+ ],
+ [
+  "('cp', 256)",
+  "Design v3",
+  "{}",
+  {
+   "mean_us": 1044.7,
+   "p50_us": 0.5,
+   "p99_us": 8570.5,
+   "p999_us": 11693.7,
+   "by_kind": {
+    "read": 2455.4,
+    "write": 0.5
+   },
+   "hdd_util": 0.026,
+   "hdd_busy_s": 3675.4,
+   "ssd_busy_s": 2.4,
+   "ssd_written_GB": 0.146,
+   "migrated_GB": 0.087,
+   "moves_done": 325,
+   "moves_aborted": 2,
+   "metadata_writes": 325,
+   "class_changes_in_memory": 3011,
+   "avg_dirty_in_RAM_MB": 0.17,
+   "avg_single_copy_on_SSD_MB": 1.52,
+   "policy_metadata_pct_of_RAM": 1.15,
+   "cache_metadata_pct_of_RAM": 7.55,
+   "lost_on_reboot_MB": 0.78,
+   "after_reboot_mean_us": 933.7,
+   "secs": 6
+  }
+ ]
+]

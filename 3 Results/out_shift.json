@@ -1,0 +1,473 @@
+{
+ "1": {
+  "Shared LRU (bcache-style)": {
+   "hot@A": {
+    "n": 209735,
+    "mean_us": 60.5,
+    "p99_us": 80.5
+   },
+   "newhot@B": {
+    "n": 179913,
+    "mean_us": 166.5,
+    "p99_us": 6000.0
+   },
+   "normal@A": {
+    "n": 90265,
+    "mean_us": 2832.7,
+    "p99_us": 6080.0
+   },
+   "normal@B": {
+    "n": 29887,
+    "mean_us": 3865.9,
+    "p99_us": 6000.5
+   },
+   "stream@B": {
+    "n": 90200,
+    "mean_us": 6000.0,
+    "p99_us": 6000.0
+   },
+   "layer_share": {
+    "hdd": 0.224,
+    "ram": 0.663,
+    "ssdc": 0.113
+   },
+   "migrated_blocks": 0,
+   "inode_writes": 0,
+   "reclass_events": 0,
+   "ram_evictions": 235820,
+   "ssdc_evictions": 150076
+  },
+  "Per-inode tiers (bcachefs-style)": {
+   "hot@A": {
+    "n": 209735,
+    "mean_us": 9.4,
+    "p99_us": 80.5
+   },
+   "newhot@B": {
+    "n": 179913,
+    "mean_us": 31.5,
+    "p99_us": 160.0
+   },
+   "normal@A": {
+    "n": 90265,
+    "mean_us": 2820.0,
+    "p99_us": 6080.0
+   },
+   "normal@B": {
+    "n": 29887,
+    "mean_us": 2493.6,
+    "p99_us": 6000.5
+   },
+   "stream@B": {
+    "n": 90200,
+    "mean_us": 6000.0,
+    "p99_us": 6000.0
+   },
+   "layer_share": {
+    "hdd": 0.206,
+    "ram": 0.663,
+    "ssd": 0.003,
+    "ssdc": 0.129
+   },
+   "migrated_blocks": 0,
+   "inode_writes": 0,
+   "reclass_events": 0,
+   "ram_evictions": 235820,
+   "ssdc_evictions": 48865
+  },
+  "Inode-class (static classes)": {
+   "hot@A": {
+    "n": 209735,
+    "mean_us": 8.2,
+    "p99_us": 80.5
+   },
+   "newhot@B": {
+    "n": 179913,
+    "mean_us": 38.6,
+    "p99_us": 80.5
+   },
+   "normal@A": {
+    "n": 90265,
+    "mean_us": 3237.9,
+    "p99_us": 6080.0
+   },
+   "normal@B": {
+    "n": 29887,
+    "mean_us": 3054.5,
+    "p99_us": 6000.5
+   },
+   "stream@B": {
+    "n": 90200,
+    "mean_us": 6000.0,
+    "p99_us": 6000.0
+   },
+   "layer_share": {
+    "hdd": 0.219,
+    "ram": 0.669,
+    "ssd": 0.002,
+    "ssdc": 0.11
+   },
+   "migrated_blocks": 0,
+   "inode_writes": 0,
+   "reclass_events": 0,
+   "ram_evictions": 231308,
+   "ram_borrow_evictions": 146254,
+   "ssdc_evictions": 59477,
+   "ssdc_borrow_evictions": 0
+  },
+  "Inode-class (learned classes)": {
+   "hot@A": {
+    "n": 209735,
+    "mean_us": 52.9,
+    "p99_us": 80.5
+   },
+   "newhot@B": {
+    "n": 179913,
+    "mean_us": 28.0,
+    "p99_us": 80.5
+   },
+   "normal@A": {
+    "n": 90265,
+    "mean_us": 3190.0,
+    "p99_us": 6080.0
+   },
+   "normal@B": {
+    "n": 29887,
+    "mean_us": 2254.4,
+    "p99_us": 6000.5
+   },
+   "stream@B": {
+    "n": 90200,
+    "mean_us": 6000.0,
+    "p99_us": 6000.0
+   },
+   "layer_share": {
+    "hdd": 0.214,
+    "ram": 0.688,
+    "ssd": 0.002,
+    "ssdc": 0.095
+   },
+   "migrated_blocks": 6824,
+   "inode_writes": 857,
+   "reclass_events": 857,
+   "ram_evictions": 217632,
+   "ram_borrow_evictions": 97963,
+   "ssdc_evictions": 54646,
+   "ssdc_borrow_evictions": 2362
+  }
+ },
+ "2": {
+  "Shared LRU (bcache-style)": {
+   "hot@A": {
+    "n": 210250,
+    "mean_us": 61.1,
+    "p99_us": 80.5
+   },
+   "newhot@B": {
+    "n": 180476,
+    "mean_us": 164.4,
+    "p99_us": 6000.0
+   },
+   "normal@A": {
+    "n": 89750,
+    "mean_us": 2838.1,
+    "p99_us": 6080.0
+   },
+   "normal@B": {
+    "n": 29708,
+    "mean_us": 3854.9,
+    "p99_us": 6000.5
+   },
+   "stream@B": {
+    "n": 89816,
+    "mean_us": 6000.0,
+    "p99_us": 6000.0
+   },
+   "layer_share": {
+    "hdd": 0.223,
+    "ram": 0.665,
+    "ssdc": 0.112
+   },
+   "migrated_blocks": 0,
+   "inode_writes": 0,
+   "reclass_events": 0,
+   "ram_evictions": 234163,
+   "ssdc_evictions": 149353
+  },
+  "Per-inode tiers (bcachefs-style)": {
+   "hot@A": {
+    "n": 210250,
+    "mean_us": 9.2,
+    "p99_us": 80.5
+   },
+   "newhot@B": {
+    "n": 180476,
+    "mean_us": 30.4,
+    "p99_us": 160.0
+   },
+   "normal@A": {
+    "n": 89750,
+    "mean_us": 2825.2,
+    "p99_us": 6080.0
+   },
+   "normal@B": {
+    "n": 29708,
+    "mean_us": 2494.0,
+    "p99_us": 6000.5
+   },
+   "stream@B": {
+    "n": 89816,
+    "mean_us": 6000.0,
+    "p99_us": 6000.0
+   },
+   "layer_share": {
+    "hdd": 0.205,
+    "ram": 0.665,
+    "ssd": 0.003,
+    "ssdc": 0.127
+   },
+   "migrated_blocks": 0,
+   "inode_writes": 0,
+   "reclass_events": 0,
+   "ram_evictions": 234163,
+   "ssdc_evictions": 48639
+  },
+  "Inode-class (static classes)": {
+   "hot@A": {
+    "n": 210250,
+    "mean_us": 8.1,
+    "p99_us": 80.5
+   },
+   "newhot@B": {
+    "n": 180476,
+    "mean_us": 38.7,
+    "p99_us": 80.5
+   },
+   "normal@A": {
+    "n": 89750,
+    "mean_us": 3239.6,
+    "p99_us": 6080.0
+   },
+   "normal@B": {
+    "n": 29708,
+    "mean_us": 3054.2,
+    "p99_us": 6000.5
+   },
+   "stream@B": {
+    "n": 89816,
+    "mean_us": 6000.0,
+    "p99_us": 6000.0
+   },
+   "layer_share": {
+    "hdd": 0.218,
+    "ram": 0.671,
+    "ssd": 0.002,
+    "ssdc": 0.109
+   },
+   "migrated_blocks": 0,
+   "inode_writes": 0,
+   "reclass_events": 0,
+   "ram_evictions": 229984,
+   "ram_borrow_evictions": 145397,
+   "ssdc_evictions": 59142,
+   "ssdc_borrow_evictions": 0
+  },
+  "Inode-class (learned classes)": {
+   "hot@A": {
+    "n": 210250,
+    "mean_us": 52.3,
+    "p99_us": 80.5
+   },
+   "newhot@B": {
+    "n": 180476,
+    "mean_us": 27.6,
+    "p99_us": 80.5
+   },
+   "normal@A": {
+    "n": 89750,
+    "mean_us": 3195.3,
+    "p99_us": 6080.0
+   },
+   "normal@B": {
+    "n": 29708,
+    "mean_us": 2240.6,
+    "p99_us": 6000.5
+   },
+   "stream@B": {
+    "n": 89816,
+    "mean_us": 6000.0,
+    "p99_us": 6000.0
+   },
+   "layer_share": {
+    "hdd": 0.213,
+    "ram": 0.69,
+    "ssd": 0.002,
+    "ssdc": 0.094
+   },
+   "migrated_blocks": 6880,
+   "inode_writes": 862,
+   "reclass_events": 862,
+   "ram_evictions": 216471,
+   "ram_borrow_evictions": 96757,
+   "ssdc_evictions": 54287,
+   "ssdc_borrow_evictions": 2208
+  }
+ },
+ "3": {
+  "Shared LRU (bcache-style)": {
+   "hot@A": {
+    "n": 210006,
+    "mean_us": 61.0,
+    "p99_us": 80.5
+   },
+   "newhot@B": {
+    "n": 180252,
+    "mean_us": 166.0,
+    "p99_us": 6000.0
+   },
+   "normal@A": {
+    "n": 89994,
+    "mean_us": 2832.5,
+    "p99_us": 6080.0
+   },
+   "normal@B": {
+    "n": 29956,
+    "mean_us": 3856.6,
+    "p99_us": 6000.5
+   },
+   "stream@B": {
+    "n": 89792,
+    "mean_us": 6000.0,
+    "p99_us": 6000.0
+   },
+   "layer_share": {
+    "hdd": 0.223,
+    "ram": 0.664,
+    "ssdc": 0.112
+   },
+   "migrated_blocks": 0,
+   "inode_writes": 0,
+   "reclass_events": 0,
+   "ram_evictions": 234847,
+   "ssdc_evictions": 149556
+  },
+  "Per-inode tiers (bcachefs-style)": {
+   "hot@A": {
+    "n": 210006,
+    "mean_us": 9.3,
+    "p99_us": 80.5
+   },
+   "newhot@B": {
+    "n": 180252,
+    "mean_us": 31.6,
+    "p99_us": 160.0
+   },
+   "normal@A": {
+    "n": 89994,
+    "mean_us": 2819.0,
+    "p99_us": 6080.0
+   },
+   "normal@B": {
+    "n": 29956,
+    "mean_us": 2504.8,
+    "p99_us": 6000.5
+   },
+   "stream@B": {
+    "n": 89792,
+    "mean_us": 6000.0,
+    "p99_us": 6000.0
+   },
+   "layer_share": {
+    "hdd": 0.205,
+    "ram": 0.664,
+    "ssd": 0.003,
+    "ssdc": 0.128
+   },
+   "migrated_blocks": 0,
+   "inode_writes": 0,
+   "reclass_events": 0,
+   "ram_evictions": 234847,
+   "ssdc_evictions": 48847
+  },
+  "Inode-class (static classes)": {
+   "hot@A": {
+    "n": 210006,
+    "mean_us": 8.2,
+    "p99_us": 80.5
+   },
+   "newhot@B": {
+    "n": 180252,
+    "mean_us": 39.5,
+    "p99_us": 80.5
+   },
+   "normal@A": {
+    "n": 89994,
+    "mean_us": 3236.3,
+    "p99_us": 6080.0
+   },
+   "normal@B": {
+    "n": 29956,
+    "mean_us": 3059.7,
+    "p99_us": 6000.5
+   },
+   "stream@B": {
+    "n": 89792,
+    "mean_us": 6000.0,
+    "p99_us": 6000.0
+   },
+   "layer_share": {
+    "hdd": 0.218,
+    "ram": 0.67,
+    "ssd": 0.002,
+    "ssdc": 0.11
+   },
+   "migrated_blocks": 0,
+   "inode_writes": 0,
+   "reclass_events": 0,
+   "ram_evictions": 230794,
+   "ram_borrow_evictions": 146523,
+   "ssdc_evictions": 59396,
+   "ssdc_borrow_evictions": 0
+  },
+  "Inode-class (learned classes)": {
+   "hot@A": {
+    "n": 210006,
+    "mean_us": 54.5,
+    "p99_us": 80.5
+   },
+   "newhot@B": {
+    "n": 180252,
+    "mean_us": 28.4,
+    "p99_us": 80.5
+   },
+   "normal@A": {
+    "n": 89994,
+    "mean_us": 3204.6,
+    "p99_us": 6080.0
+   },
+   "normal@B": {
+    "n": 29956,
+    "mean_us": 2265.2,
+    "p99_us": 6000.5
+   },
+   "stream@B": {
+    "n": 89792,
+    "mean_us": 6000.0,
+    "p99_us": 6000.0
+   },
+   "layer_share": {
+    "hdd": 0.214,
+    "ram": 0.69,
+    "ssd": 0.002,
+    "ssdc": 0.093
+   },
+   "migrated_blocks": 6672,
+   "inode_writes": 837,
+   "reclass_events": 837,
+   "ram_evictions": 216259,
+   "ram_borrow_evictions": 93413,
+   "ssdc_evictions": 54813,
+   "ssdc_borrow_evictions": 2031
+  }
+ }
+}

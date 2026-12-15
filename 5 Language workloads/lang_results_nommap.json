@@ -1,0 +1,224 @@
+{
+ "C (git)": {
+  "LRU (old baseline)": {
+   "mean_us": 28968.4,
+   "p99_us": 105950.0,
+   "hdd_busy_s": 122.3,
+   "ssd_written_GB": 0.235,
+   "migrated_GB": 0.0
+  },
+  "S3-FIFO + bcache cutoff": {
+   "mean_us": 28912.8,
+   "p99_us": 105950.0,
+   "hdd_busy_s": 128.1,
+   "ssd_written_GB": 0.047,
+   "migrated_GB": 0.0
+  },
+  "Design v3.2": {
+   "mean_us": 28912.8,
+   "p99_us": 105950.0,
+   "hdd_busy_s": 128.1,
+   "ssd_written_GB": 0.047,
+   "migrated_GB": 0.0
+  },
+  "Combined + learned pins": {
+   "mean_us": 28940.1,
+   "p99_us": 105950.0,
+   "hdd_busy_s": 139.4,
+   "ssd_written_GB": 0.059,
+   "migrated_GB": 0.068
+  },
+  "v4 (learned pins + layered RAM)": {
+   "mean_us": 28924.6,
+   "p99_us": 105950.0,
+   "hdd_busy_s": 138.6,
+   "ssd_written_GB": 0.059,
+   "migrated_GB": 0.068
+  }
+ },
+ "Rust (cargo build)": {
+  "LRU (old baseline)": {
+   "mean_us": 772.7,
+   "p99_us": 10100.0,
+   "hdd_busy_s": 145.2,
+   "ssd_written_GB": 0.112,
+   "migrated_GB": 0.0
+  },
+  "S3-FIFO + bcache cutoff": {
+   "mean_us": 725.2,
+   "p99_us": 9871.6,
+   "hdd_busy_s": 144.1,
+   "ssd_written_GB": 0.107,
+   "migrated_GB": 0.0
+  },
+  "Design v3.2": {
+   "mean_us": 730.2,
+   "p99_us": 9300.0,
+   "hdd_busy_s": 144.9,
+   "ssd_written_GB": 0.023,
+   "migrated_GB": 0.022
+  },
+  "Combined + learned pins": {
+   "mean_us": 717.7,
+   "p99_us": 9550.0,
+   "hdd_busy_s": 153.4,
+   "ssd_written_GB": 0.021,
+   "migrated_GB": 0.028
+  },
+  "v4 (learned pins + layered RAM)": {
+   "mean_us": 720.2,
+   "p99_us": 9650.0,
+   "hdd_busy_s": 153.6,
+   "ssd_written_GB": 0.024,
+   "migrated_GB": 0.034
+  }
+ },
+ "Go (go build)": {
+  "LRU (old baseline)": {
+   "mean_us": 645.0,
+   "p99_us": 6728.6,
+   "hdd_busy_s": 271.6,
+   "ssd_written_GB": 0.256,
+   "migrated_GB": 0.0
+  },
+  "S3-FIFO + bcache cutoff": {
+   "mean_us": 632.2,
+   "p99_us": 8926.2,
+   "hdd_busy_s": 276.9,
+   "ssd_written_GB": 0.243,
+   "migrated_GB": 0.0
+  },
+  "Design v3.2": {
+   "mean_us": 634.1,
+   "p99_us": 9053.2,
+   "hdd_busy_s": 276.9,
+   "ssd_written_GB": 0.244,
+   "migrated_GB": 0.0
+  },
+  "Combined + learned pins": {
+   "mean_us": 640.5,
+   "p99_us": 9882.7,
+   "hdd_busy_s": 344.1,
+   "ssd_written_GB": 0.285,
+   "migrated_GB": 0.311
+  },
+  "v4 (learned pins + layered RAM)": {
+   "mean_us": 681.5,
+   "p99_us": 9909.8,
+   "hdd_busy_s": 346.2,
+   "ssd_written_GB": 0.212,
+   "migrated_GB": 0.15
+  }
+ },
+ "Java (javac + indexer)": {
+  "LRU (old baseline)": {
+   "mean_us": 5184.5,
+   "p99_us": 159065.6,
+   "hdd_busy_s": 29.0,
+   "ssd_written_GB": 0.108,
+   "migrated_GB": 0.0
+  },
+  "S3-FIFO + bcache cutoff": {
+   "mean_us": 4701.6,
+   "p99_us": 131440.8,
+   "hdd_busy_s": 28.5,
+   "ssd_written_GB": 0.086,
+   "migrated_GB": 0.0
+  },
+  "Design v3.2": {
+   "mean_us": 4701.6,
+   "p99_us": 131440.8,
+   "hdd_busy_s": 28.5,
+   "ssd_written_GB": 0.086,
+   "migrated_GB": 0.0
+  },
+  "Combined + learned pins": {
+   "mean_us": 5090.5,
+   "p99_us": 154842.0,
+   "hdd_busy_s": 30.8,
+   "ssd_written_GB": 0.017,
+   "migrated_GB": 0.016
+  },
+  "v4 (learned pins + layered RAM)": {
+   "mean_us": 5198.2,
+   "p99_us": 159215.6,
+   "hdd_busy_s": 30.8,
+   "ssd_written_GB": 0.017,
+   "migrated_GB": 0.016
+  }
+ },
+ "JavaScript (tsc + node)": {
+  "LRU (old baseline)": {
+   "mean_us": 20287.3,
+   "p99_us": 111100.0,
+   "hdd_busy_s": 20.0,
+   "ssd_written_GB": 0.041,
+   "migrated_GB": 0.0
+  },
+  "S3-FIFO + bcache cutoff": {
+   "mean_us": 20260.8,
+   "p99_us": 111100.0,
+   "hdd_busy_s": 20.0,
+   "ssd_written_GB": 0.032,
+   "migrated_GB": 0.0
+  },
+  "Design v3.2": {
+   "mean_us": 20260.8,
+   "p99_us": 111100.0,
+   "hdd_busy_s": 20.0,
+   "ssd_written_GB": 0.032,
+   "migrated_GB": 0.0
+  },
+  "Combined + learned pins": {
+   "mean_us": 18784.2,
+   "p99_us": 111100.0,
+   "hdd_busy_s": 25.3,
+   "ssd_written_GB": 0.013,
+   "migrated_GB": 0.009
+  },
+  "v4 (learned pins + layered RAM)": {
+   "mean_us": 18784.1,
+   "p99_us": 111100.0,
+   "hdd_busy_s": 25.3,
+   "ssd_written_GB": 0.013,
+   "migrated_GB": 0.009
+  }
+ },
+ "Python (pip + scripts)": {
+  "LRU (old baseline)": {
+   "mean_us": 5221.7,
+   "p99_us": 57500.0,
+   "hdd_busy_s": 59.0,
+   "ssd_written_GB": 0.076,
+   "migrated_GB": 0.0
+  },
+  "S3-FIFO + bcache cutoff": {
+   "mean_us": 7034.6,
+   "p99_us": 51350.0,
+   "hdd_busy_s": 58.7,
+   "ssd_written_GB": 0.074,
+   "migrated_GB": 0.0
+  },
+  "Design v3.2": {
+   "mean_us": 7038.1,
+   "p99_us": 51350.0,
+   "hdd_busy_s": 58.7,
+   "ssd_written_GB": 0.074,
+   "migrated_GB": 0.0
+  },
+  "Combined + learned pins": {
+   "mean_us": 6816.9,
+   "p99_us": 51350.0,
+   "hdd_busy_s": 61.6,
+   "ssd_written_GB": 0.02,
+   "migrated_GB": 0.02
+  },
+  "v4 (learned pins + layered RAM)": {
+   "mean_us": 5197.4,
+   "p99_us": 54950.0,
+   "hdd_busy_s": 61.6,
+   "ssd_written_GB": 0.02,
+   "migrated_GB": 0.02
+  }
+ }
+}

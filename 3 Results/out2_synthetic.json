@@ -1,0 +1,210 @@
+{
+ "isolation": {
+  "results": {
+   "Shared LRU, no tiering": {
+    "mean_us": 1867.3,
+    "p99_us": 6000.0,
+    "p999_us": 6000.0,
+    "by_kind": {
+     "hot@A": 60.7,
+     "hot@B": 576.9,
+     "hot@C": 41.5,
+     "normal@A": 2804.6,
+     "normal@B": 4368.2,
+     "normal@C": 2764.3,
+     "stream@B": 6000.0
+    },
+    "fg_device_s": 1680.6,
+    "migration_device_s": 0.0,
+    "total_device_s": 1680.6,
+    "migrated_blocks": 0,
+    "class_changes": 0
+   },
+   "Heat tiering only (Ziggurat-style)": {
+    "mean_us": 1797.6,
+    "p99_us": 6000.0,
+    "p999_us": 6000.0,
+    "by_kind": {
+     "hot@A": 41.1,
+     "hot@B": 549.0,
+     "hot@C": 27.4,
+     "normal@A": 2430.2,
+     "normal@B": 4289.5,
+     "normal@C": 2593.1,
+     "stream@B": 6000.0
+    },
+    "fg_device_s": 1617.8,
+    "migration_device_s": 168.2,
+    "total_device_s": 1786.1,
+    "migrated_blocks": 27576,
+    "class_changes": 2403
+   },
+   "Design v1 (static shares, top-k)": {
+    "mean_us": 1611.7,
+    "p99_us": 6000.0,
+    "p999_us": 6000.0,
+    "by_kind": {
+     "hot@A": 44.8,
+     "hot@B": 12.5,
+     "hot@C": 12.5,
+     "normal@A": 2474.0,
+     "normal@B": 2310.6,
+     "normal@C": 2331.7,
+     "stream@B": 6000.0
+    },
+    "fg_device_s": 1450.5,
+    "migration_device_s": 250.8,
+    "total_device_s": 1701.4,
+    "migrated_blocks": 41120,
+    "class_changes": 2795
+   },
+   "Design v2 (adaptive, cost-benefit, decoupled)": {
+    "mean_us": 1655.9,
+    "p99_us": 6000.0,
+    "p999_us": 6000.0,
+    "by_kind": {
+     "hot@A": 69.9,
+     "hot@B": 12.0,
+     "hot@C": 19.3,
+     "normal@A": 2770.2,
+     "normal@B": 2461.7,
+     "normal@C": 2327.0,
+     "stream@B": 6000.0
+    },
+    "fg_device_s": 1490.3,
+    "migration_device_s": 20.6,
+    "total_device_s": 1510.9,
+    "migrated_blocks": 3384,
+    "class_changes": 1010
+   }
+  }
+ },
+ "shift": {
+  "results": {
+   "Shared LRU, no tiering": {
+    "mean_us": 1583.8,
+    "p99_us": 6000.0,
+    "p999_us": 6000.0,
+    "by_kind": {
+     "hot@A": 60.7,
+     "newhot@B": 157.3,
+     "normal@A": 2804.6,
+     "normal@B": 3845.1,
+     "stream@B": 6000.0
+    },
+    "fg_device_s": 950.3,
+    "migration_device_s": 0.0,
+    "total_device_s": 950.3,
+    "migrated_blocks": 0,
+    "class_changes": 0
+   },
+   "Heat tiering only (Ziggurat-style)": {
+    "mean_us": 1515.0,
+    "p99_us": 6000.0,
+    "p999_us": 6000.0,
+    "by_kind": {
+     "hot@A": 41.1,
+     "newhot@B": 148.6,
+     "normal@A": 2430.2,
+     "normal@B": 3784.7,
+     "stream@B": 6000.0
+    },
+    "fg_device_s": 909.0,
+    "migration_device_s": 116.4,
+    "total_device_s": 1025.5,
+    "migrated_blocks": 19088,
+    "class_changes": 1643
+   },
+   "Design v1 (static shares, top-k)": {
+    "mean_us": 1401.5,
+    "p99_us": 6000.0,
+    "p999_us": 6000.0,
+    "by_kind": {
+     "hot@A": 44.8,
+     "newhot@B": 15.5,
+     "normal@A": 2474.0,
+     "normal@B": 2147.8,
+     "stream@B": 6000.0
+    },
+    "fg_device_s": 840.9,
+    "migration_device_s": 151.5,
+    "total_device_s": 992.4,
+    "migrated_blocks": 24832,
+    "class_changes": 2002
+   },
+   "Design v2 (adaptive, cost-benefit, decoupled)": {
+    "mean_us": 1468.2,
+    "p99_us": 6000.0,
+    "p999_us": 6000.0,
+    "by_kind": {
+     "hot@A": 69.9,
+     "newhot@B": 23.4,
+     "normal@A": 2770.2,
+     "normal@B": 2369.0,
+     "stream@B": 6000.0
+    },
+    "fg_device_s": 880.9,
+    "migration_device_s": 14.4,
+    "total_device_s": 895.3,
+    "migrated_blocks": 2360,
+    "class_changes": 996
+   }
+  }
+ },
+ "flat": {
+  "results": {
+   "Shared LRU, no tiering": {
+    "mean_us": 3071.1,
+    "p99_us": 6000.0,
+    "p999_us": 6000.0,
+    "by_kind": {
+     "flat@A": 3071.1
+    },
+    "fg_device_s": 921.3,
+    "migration_device_s": 0.0,
+    "total_device_s": 921.3,
+    "migrated_blocks": 0,
+    "class_changes": 0
+   },
+   "Heat tiering only (Ziggurat-style)": {
+    "mean_us": 2415.9,
+    "p99_us": 6000.0,
+    "p999_us": 6000.0,
+    "by_kind": {
+     "flat@A": 2415.9
+    },
+    "fg_device_s": 724.8,
+    "migration_device_s": 387.1,
+    "total_device_s": 1111.8,
+    "migrated_blocks": 63456,
+    "class_changes": 3966
+   },
+   "Design v1 (static shares, top-k)": {
+    "mean_us": 2821.7,
+    "p99_us": 6000.0,
+    "p999_us": 6000.0,
+    "by_kind": {
+     "flat@A": 2821.7
+    },
+    "fg_device_s": 846.5,
+    "migration_device_s": 387.1,
+    "total_device_s": 1233.6,
+    "migrated_blocks": 63456,
+    "class_changes": 3966
+   },
+   "Design v2 (adaptive, cost-benefit, decoupled)": {
+    "mean_us": 2961.6,
+    "p99_us": 6000.0,
+    "p999_us": 6000.0,
+    "by_kind": {
+     "flat@A": 2961.6
+    },
+    "fg_device_s": 888.5,
+    "migration_device_s": 7.3,
+    "total_device_s": 895.8,
+    "migrated_blocks": 1200,
+    "class_changes": 2934
+   }
+  }
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "VM trace (CloudPhysics)": {
+  "A: hindsight eviction only": 200.6,
+  "B: hindsight placement only": 104.9,
+  "C: both": 146.8
+ },
+ "Synthetic isolation": {
+  "A: hindsight eviction only": 391.7,
+  "B: hindsight placement only": 366.3,
+  "C: both": 265.6
+ },
+ "Synthetic shift": {
+  "A: hindsight eviction only": 442.4,
+  "B: hindsight placement only": 432.2,
+  "C: both": 327.8
+ },
+ "Synthetic flat": {
+  "A: hindsight eviction only": 4313.4,
+  "B: hindsight placement only": 5068.7,
+  "C: both": 4431.6
+ },
+ "C (git)": {
+  "A: hindsight eviction only": 94.4,
+  "B: hindsight placement only": 40.1,
+  "C: both": 38.9
+ },
+ "Rust (cargo)": {
+  "A: hindsight eviction only": 91.1,
+  "B: hindsight placement only": 53.0,
+  "C: both": 52.9
+ },
+ "Go (go build)": {
+  "A: hindsight eviction only": 181.6,
+  "B: hindsight placement only": 207.9,
+  "C: both": 177.9
+ },
+ "Java (indexer)": {
+  "A: hindsight eviction only": 905.8,
+  "B: hindsight placement only": 739.7,
+  "C: both": 718.4
+ },
+ "JavaScript (tsc)": {
+  "A: hindsight eviction only": 1093.0,
+  "B: hindsight placement only": 1009.6,
+  "C: both": 928.1
+ },
+ "Python (pip)": {
+  "A: hindsight eviction only": 516.7,
+  "B: hindsight placement only": 488.7,
+  "C: both": 434.9
+ }
+}
